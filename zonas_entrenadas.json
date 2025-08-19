@@ -1,0 +1,74 @@
+{
+  "codigo": {
+    "x": 269,
+    "y": 220,
+    "width": 450,
+    "height": 620
+  },
+  "tema": {
+    "x": 823,
+    "y": 219,
+    "width": 54,
+    "height": 367
+  },
+  "bloque_1": {
+    "x": 265,
+    "y": 904,
+    "width": 310,
+    "height": 674
+  },
+  "bloque_2": {
+    "x": 265,
+    "y": 1619,
+    "width": 312,
+    "height": 687
+  },
+  "bloque_3": {
+    "x": 637,
+    "y": 903,
+    "width": 316,
+    "height": 676
+  },
+  "bloque_4": {
+    "x": 637,
+    "y": 1619,
+    "width": 315,
+    "height": 685
+  },
+  "bloque_5": {
+    "x": 1012,
+    "y": 188,
+    "width": 315,
+    "height": 676
+  },
+  "bloque_6": {
+    "x": 1013,
+    "y": 903,
+    "width": 316,
+    "height": 680
+  },
+  "bloque_7": {
+    "x": 1016,
+    "y": 1622,
+    "width": 305,
+    "height": 682
+  },
+  "bloque_8": {
+    "x": 1387,
+    "y": 191,
+    "width": 312,
+    "height": 673
+  },
+  "bloque_9": {
+    "x": 1385,
+    "y": 904,
+    "width": 312,
+    "height": 676
+  },
+  "bloque_10": {
+    "x": 1388,
+    "y": 1622,
+    "width": 312,
+    "height": 684
+  }
+}
